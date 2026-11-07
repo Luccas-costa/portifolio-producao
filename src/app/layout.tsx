@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 // app/layout.tsx
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
