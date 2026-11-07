@@ -1,20 +1,19 @@
-import React from 'react'
+/* eslint-disable prettier/prettier */
+"use client";
+import React from "react";
 
-type Props = {
-  active: boolean
-  onClick: () => void
-  title: string
-}
-
+type Props = { active: boolean; onClick: () => void; title: string };
 export default function Minilink({ active, onClick, title }: Props) {
   return (
-    <div
+    <button
+      type="button"
       onClick={onClick}
-      className={`flex cursor-pointer items-center gap-2 rounded-[8px] hover:bg-white ${active ? 'border border-black/10 bg-white' : 'border border-white/0 bg-white/0'}`}
-      style={{ padding: '4px 12px 4px 4px' }}
+      aria-pressed={active}
+      className={`flex min-h-9 shrink-0 cursor-pointer snap-start items-center gap-1.5 whitespace-nowrap rounded-lg transition-colors hover:bg-white ${active ? "border border-black/10 bg-white shadow-sm" : "border border-transparent bg-transparent"}`}
+      style={{ padding: "6px 11px" }}
     >
-      <div className="size-[1.5rem] rounded-[6px] bg-blue-500"></div>
+      <div className="hidden size-[1.5rem] rounded-[6px] bg-blue-500 sm:block" />
       <div className="text-sm text-black">{title}</div>
-    </div>
-  )
+    </button>
+  );
 }

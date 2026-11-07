@@ -1,20 +1,19 @@
-import React, { useState } from 'react'
+/* eslint-disable prettier/prettier */
+"use client";
+import React, { useState } from "react";
 
-const COLORS = ['#F59794', '#F2B880', '#F2E394', '#C1E1C1', '#F2B5D4']
-
-const getRandomColor = () => COLORS[Math.floor(Math.random() * COLORS.length)]
-
+const COLORS = ["#F59794", "#F2B880", "#F2E394", "#C1E1C1", "#F2B5D4"];
 export default function Testemunials() {
-  const [color, setColor] = useState(getRandomColor)
-  const [hovered, setHovered] = useState(false)
+  const [color, setColor] = useState("#F59794");
+  const [hovered, setHovered] = useState(false);
   return (
     <div
       onMouseEnter={() => {
-        setColor(getRandomColor())
-        setHovered(true)
+        setColor(COLORS[Math.floor(Math.random() * COLORS.length)]);
+        setHovered(true);
       }}
       onMouseLeave={() => setHovered(false)}
-      className="group relative flex w-full items-center justify-center border border-black/10 text-[#1b1b1b] transition-all duration-300"
+      className="group relative flex w-full min-w-0 flex-col items-center justify-center border border-black/10 text-[#1b1b1b] transition-all duration-300 md:flex-row"
       style={{
         borderColor: hovered ? color : undefined,
         backgroundColor: hovered ? `${color}25` : undefined,
@@ -57,66 +56,39 @@ export default function Testemunials() {
           text="1"
           position="top-[-4px]"
         />
-        <CardAnimation
-          color={color}
-          className="bottom-[-1px] right-[-22px]"
-          text="-1"
-          position="bottom-[0px] rotate-0 left-[-2px] h-[3px] rounded-t-full"
-        />
-        <CardAnimation
-          color={color}
-          className="right-[-22px] top-[-1px]"
-          text="-2"
-          position="top-[0px] rotate-0 left-[-2px] h-[3px] rounded-t-full"
-        />
-        <CardAnimation
-          color={color}
-          className="bottom-[-1px] left-[-22px]"
-          text="-2"
-          position="bottom-[0px] rotate-0 right-[-2px] h-[3px] rounded-t-full"
-        />
-        <CardAnimation
-          color={color}
-          className="left-[-22px] top-[-1px]"
-          text="-1"
-          position="top-[0px] rotate-0 right-[-2px] h-[3px] rounded-t-full"
-        />
       </div>
-      <div className="flex w-1/2 flex-col items-center gap-8 px-12 py-16 text-center">
-        <div className="w-[85%]">
-          “Working with Andy has been an absolute pleasure. Very happy with the
-          final result.{' '}
-          <span className="font-bold text-[#1b1b1b]">Highly recommend!</span>”
+      <div className="flex w-full flex-col items-center gap-3 px-4 py-7 text-center sm:gap-5 sm:px-6 sm:py-10 md:w-1/2 md:px-12 md:py-16">
+        <div className="text-sm uppercase tracking-widest text-black/35">
+          LaudyCardio / Tempo
         </div>
-        <div className="flex items-center gap-4">
-          <div className="size-14 rounded-full bg-[#F2F2F2]"></div>
-          <div className="text-black/40">
-            Catherine Zhang, Co-Founder Narrable
-          </div>
+        <div className="text-2xl font-semibold tracking-tight sm:text-3xl md:text-4xl">
+          15 → 3 min
+        </div>
+        <div className="max-w-[340px] text-black/60">
+          IA apoiando a leitura de ECG e a elaboração de laudos, com menos
+          etapas manuais.
         </div>
       </div>
       <div
-        className="flex w-1/2 flex-col items-center gap-8 border-l px-12 py-16 text-center transition-all duration-300"
+        className="flex w-full flex-col items-center gap-3 border-t border-black/10 px-4 py-7 text-center sm:gap-5 sm:px-6 sm:py-10 md:w-1/2 md:border-l md:border-t-0 md:px-12 md:py-16"
         style={{
-          borderLeftColor: hovered ? color : 'rgba(0,0,0,0.1)',
-          borderLeftStyle: hovered ? 'dashed' : 'solid',
+          borderLeftColor: hovered ? color : undefined,
+          borderLeftStyle: hovered ? "dashed" : "solid",
         }}
       >
-        <div className="w-[88%]">
-          “Andy did an
-          <span className="font-bold text-[#1b1b1b]">
-            absolutely stellar job
-          </span>
-          on our new website. Everything was on point and better than our team
-          expected.”
+        <div className="text-sm uppercase tracking-widest text-black/35">
+          BVCore / Eficiência
         </div>
-        <div className="flex items-center gap-4">
-          <div className="size-14 rounded-full bg-[#F2F2F2]"></div>
-          <div className="text-black/40">Olga Gomonova, CEO Aimiable</div>
+        <div className="text-2xl font-semibold tracking-tight sm:text-3xl md:text-4xl">
+          R$ 14 mil/mês
+        </div>
+        <div className="max-w-[340px] text-black/60">
+          Economia estimada com extração inteligente de dados e automação de
+          processos.
         </div>
       </div>
     </div>
-  )
+  );
 }
 
 export const CardAnimation = ({
@@ -125,22 +97,19 @@ export const CardAnimation = ({
   position,
   color,
 }: {
-  className?: string
-  text: string
-  position: string
-  color: string
-}) => {
-  return (
+  className?: string;
+  text: string;
+  position: string;
+  color: string;
+}) => (
+  <div
+    className={`absolute flex size-4 items-center justify-center rounded-sm ${className}`}
+    style={{ backgroundColor: color }}
+  >
+    <div className="z-40 text-xxs font-semibold">{text}</div>
     <div
-      className={`absolute flex size-4 items-center justify-center rounded-sm ${className}`}
+      className={`absolute h-[8px] w-[8px] rotate-45 ${position}`}
       style={{ backgroundColor: color }}
-    >
-      <div className="z-40 text-xxs font-semibold">{text}</div>
-
-      <div
-        className={`absolute h-[8px] w-[8px] rotate-45 ${position}`}
-        style={{ backgroundColor: color }}
-      />
-    </div>
-  )
-}
+    />
+  </div>
+);

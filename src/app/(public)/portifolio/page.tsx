@@ -21,10 +21,10 @@ export default function AnimatedBackground() {
       ) : (
         <>
           <Hero />
-          <div className="h-[200px] bg-[#070B0C]" />
+          <div className="h-20 bg-[#070B0C] sm:h-[120px] md:h-[200px]" />
           <div className="h-full bg-[#070B0C]">
             {/* REMOVIDO o bg-[#f4f4f4] daqui */}
-            <div className="h-full w-screen overflow-hidden rounded-t-[100px]">
+            <div className="h-full w-full overflow-hidden rounded-t-[40px] sm:rounded-t-[70px] md:rounded-t-[100px]">
               <Projects />
             </div>
           </div>
