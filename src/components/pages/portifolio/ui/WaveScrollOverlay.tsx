@@ -61,9 +61,9 @@ export default function WaveScrollOverlay({
   return (
     <div
       ref={containerRef}
-      className="pointer-events-none absolute inset-0 z-50"
+      className='pointer-events-none absolute inset-0 z-50'
     >
-      <motion.div className="h-full w-full overflow-hidden">
+      <motion.div className='h-full w-full overflow-hidden'>
         <ScrollIndicator
           currentStep={currentStep}
           scrollYProgress={scrollYProgress}
@@ -88,8 +88,8 @@ function ScrollIndicator({
   const ticks = Array.from({ length: totalTicks })
 
   return (
-    <div className="absolute left-4 top-0 flex h-full flex-col items-start gap-[12px] py-4">
-      <div className="relative flex h-full flex-col items-start gap-[12px]">
+    <div className='absolute left-4 top-0 flex h-full flex-col items-start gap-[12px] py-4'>
+      <div className='relative flex h-full flex-col items-start gap-[12px]'>
         <IndicatorLabel
           scrollYProgress={scrollYProgress}
           currentStep={currentStep}
@@ -149,7 +149,7 @@ function Tick({
         backgroundColor,
         opacity: tickOpacity,
       }}
-      className="h-[2px] origin-left rounded-full"
+      className='h-[2px] origin-left rounded-full'
     />
   )
 }
@@ -180,7 +180,7 @@ function IndicatorLabel({
     <motion.div
       style={{ top }}
       // Trocamos o translate-y-1/2 por um ajuste fino para centralizar com a barra de 2px
-      className="absolute left-[100px] flex -translate-y-[calc(50%-1px)] items-center gap-3 whitespace-nowrap text-sm font-medium text-[#ff3b1a]"
+      className='absolute left-[100px] flex -translate-y-[calc(50%-1px)] items-center gap-3 whitespace-nowrap text-sm font-medium text-[#ff3b1a]'
     >
       <span>Step {currentStep}</span>
     </motion.div>

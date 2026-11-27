@@ -42,7 +42,7 @@ export default function IntroAnimation() {
   }, [])
 
   return (
-    <div className="fixed left-1/2 top-1/2 flex h-[160px] max-h-14 w-[900px] -translate-x-1/2 -translate-y-[70%] items-center justify-center gap-0 overflow-hidden font-montserrat text-[50px] font-black text-zinc-200 screen450:max-h-20 screen450:text-[80px] screen700:max-h-32 screen700:text-[120px] screen900:max-h-36 screen900:text-[160px]">
+    <div className='fixed left-1/2 top-1/2 flex h-[160px] max-h-14 w-[900px] -translate-x-1/2 -translate-y-[70%] items-center justify-center gap-0 overflow-hidden font-montserrat text-[50px] font-black text-zinc-200 screen450:max-h-20 screen450:text-[80px] screen700:max-h-32 screen700:text-[120px] screen900:max-h-36 screen900:text-[160px]'>
       <motion.div
         initial={{ y: 0 }}
         animate={{ y: yValue1 }}
@@ -56,13 +56,13 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[74px] screen450:translate-y-[118px] screen700:translate-y-[175px] screen900:translate-y-[240px]">
+        <div className='translate-y-[74px] screen450:translate-y-[118px] screen700:translate-y-[175px] screen900:translate-y-[240px]'>
           L
         </div>
-        <div className="translate-y-[50px] screen450:translate-y-[70px] screen700:translate-y-[105px] screen900:translate-y-[160px]">
+        <div className='translate-y-[50px] screen450:translate-y-[70px] screen700:translate-y-[105px] screen900:translate-y-[160px]'>
           L
         </div>
-        <div className="translate-y-[25px] screen700:translate-y-[35px] screen900:translate-y-[80px]">
+        <div className='translate-y-[25px] screen700:translate-y-[35px] screen900:translate-y-[80px]'>
           L
         </div>
       </motion.div>
@@ -80,10 +80,10 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[-16px] screen700:translate-y-[-25px] screen900:translate-y-[-35px]">
+        <div className='translate-y-[-16px] screen700:translate-y-[-25px] screen900:translate-y-[-35px]'>
           U
         </div>
-        <div className="translate-y-[-39px] screen450:translate-y-[-62px] screen700:translate-y-[-95px] screen900:translate-y-[-120px]">
+        <div className='translate-y-[-39px] screen450:translate-y-[-62px] screen700:translate-y-[-95px] screen900:translate-y-[-120px]'>
           U
         </div>
       </motion.div>
@@ -101,16 +101,16 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[-40px] screen450:translate-y-[-45px] screen700:translate-y-[-65px] screen900:translate-y-[-120px]">
+        <div className='translate-y-[-40px] screen450:translate-y-[-45px] screen700:translate-y-[-65px] screen900:translate-y-[-120px]'>
           C
         </div>
-        <div className="translate-y-[-64px] screen450:translate-y-[-87px] screen700:translate-y-[-135px] screen900:translate-y-[-200px]">
+        <div className='translate-y-[-64px] screen450:translate-y-[-87px] screen700:translate-y-[-135px] screen900:translate-y-[-200px]'>
           C
         </div>
-        <div className="translate-y-[-92px] screen450:translate-y-[-134px] screen700:translate-y-[-205px] screen900:translate-y-[-280px]">
+        <div className='translate-y-[-92px] screen450:translate-y-[-134px] screen700:translate-y-[-205px] screen900:translate-y-[-280px]'>
           C
         </div>
-        <div className="translate-y-[-112px] screen450:translate-y-[-180px] screen700:translate-y-[-275px] screen900:translate-y-[-360px]">
+        <div className='translate-y-[-112px] screen450:translate-y-[-180px] screen700:translate-y-[-275px] screen900:translate-y-[-360px]'>
           C
         </div>
       </motion.div>
@@ -128,13 +128,13 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[74px] screen450:translate-y-[118px] screen700:translate-y-[175px] screen900:translate-y-[240px]">
+        <div className='translate-y-[74px] screen450:translate-y-[118px] screen700:translate-y-[175px] screen900:translate-y-[240px]'>
           C
         </div>
-        <div className="translate-y-[50px] screen450:translate-y-[70px] screen700:translate-y-[105px] screen900:translate-y-[160px]">
+        <div className='translate-y-[50px] screen450:translate-y-[70px] screen700:translate-y-[105px] screen900:translate-y-[160px]'>
           C
         </div>
-        <div className="translate-y-[25px] screen700:translate-y-[35px] screen900:translate-y-[80px]">
+        <div className='translate-y-[25px] screen700:translate-y-[35px] screen900:translate-y-[80px]'>
           C
         </div>
       </motion.div>
@@ -152,16 +152,16 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[111px] screen450:translate-y-[178px] screen700:translate-y-[265px] screen900:translate-y-[360px]">
+        <div className='translate-y-[111px] screen450:translate-y-[178px] screen700:translate-y-[265px] screen900:translate-y-[360px]'>
           A
         </div>
-        <div className="translate-y-[87px] screen450:translate-y-[131px] screen700:translate-y-[195px] screen900:translate-y-[280px]">
+        <div className='translate-y-[87px] screen450:translate-y-[131px] screen700:translate-y-[195px] screen900:translate-y-[280px]'>
           A
         </div>
-        <div className="translate-y-[62px] screen450:translate-y-[85px] screen700:translate-y-[125px] screen900:translate-y-[200px]">
+        <div className='translate-y-[62px] screen450:translate-y-[85px] screen700:translate-y-[125px] screen900:translate-y-[200px]'>
           A
         </div>
-        <div className="translate-y-[37px] screen450:translate-y-[40px] screen700:translate-y-[55px] screen900:translate-y-[120px]">
+        <div className='translate-y-[37px] screen450:translate-y-[40px] screen700:translate-y-[55px] screen900:translate-y-[120px]'>
           A
         </div>
       </motion.div>
@@ -179,40 +179,13 @@ export default function IntroAnimation() {
           mass: 1,
         }}
       >
-        <div className="translate-y-[-16px] screen700:translate-y-[-25px] screen900:translate-y-[-35px]">
+        <div className='translate-y-[-16px] screen700:translate-y-[-25px] screen900:translate-y-[-35px]'>
           S
         </div>
-        <div className="translate-y-[-39px] screen450:translate-y-[-62px] screen700:translate-y-[-95px] screen900:translate-y-[-120px]">
+        <div className='translate-y-[-39px] screen450:translate-y-[-62px] screen700:translate-y-[-95px] screen900:translate-y-[-120px]'>
           S
         </div>
       </motion.div>
-
-      {/* <motion.div
-        initial={{ y: 0 }}
-        animate={{ y: yValue3 }}
-        transition={{
-          duration: 0.4,
-          bounce: 0.2,
-          delay: 0,
-          type: 'spring',
-          stiffness: 400,
-          damping: 80,
-          mass: 1,
-        }}
-      >
-        <div className="translate-y-[-40px] screen450:translate-y-[-47px] screen700:translate-y-[-65px] screen900:translate-y-[-120px]">
-          G
-        </div>
-        <div className="translate-y-[-60px] screen450:translate-y-[-90px] screen700:translate-y-[-135px] screen900:translate-y-[-200px]">
-          G
-        </div>
-        <div className="translate-y-[-92px] screen450:translate-y-[-136px] screen700:translate-y-[-205px] screen900:translate-y-[-280px]">
-          G
-        </div>
-        <div className="translate-y-[-114px] screen450:translate-y-[-182px] screen700:translate-y-[-275px] screen900:translate-y-[-360px]">
-          G
-        </div>
-      </motion.div> */}
     </div>
   )
 }

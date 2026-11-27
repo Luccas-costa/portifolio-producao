@@ -49,7 +49,7 @@ const MarqueeRow = ({
 
   return (
     <div
-      className="flex w-max"
+      className='flex w-max'
       style={{ animation: `scroll-${direction} ${speed} linear infinite` }}
     >
       {duplicatedItems.map((item, idx) => (
@@ -69,7 +69,7 @@ export default function InfiniteSlider() {
     // Atualizado o mask-image para esconder 280px exatos e aplicar um fade de 70px (até 350px)
     // Em ui/slider.tsx (InfiniteSlider)
 
-    <section className="relative flex w-full flex-col gap-3 overflow-hidden pb-6 pt-10 [mask-image:linear-gradient(to_right,transparent_0px,transparent_280px,black_350px,black_calc(100%-350px),transparent_calc(100%-280px),transparent_100%)]">
+    <section className='relative flex w-full flex-col gap-3 overflow-hidden pb-6 pt-10 [mask-image:linear-gradient(to_right,transparent_0px,transparent_280px,black_350px,black_calc(100%-350px),transparent_calc(100%-280px),transparent_100%)]'>
       <style
         dangerouslySetInnerHTML={{
           __html: `
@@ -85,10 +85,10 @@ export default function InfiniteSlider() {
         }}
       />
 
-      <MarqueeRow items={rows[0]} direction="left" speed="250s" />
-      <MarqueeRow items={rows[1]} direction="right" speed="270s" />
-      <MarqueeRow items={rows[2]} direction="left" speed="260s" />
-      <MarqueeRow items={rows[3]} direction="right" speed="280s" />
+      <MarqueeRow items={rows[0]} direction='left' speed='250s' />
+      <MarqueeRow items={rows[1]} direction='right' speed='270s' />
+      <MarqueeRow items={rows[2]} direction='left' speed='260s' />
+      <MarqueeRow items={rows[3]} direction='right' speed='280s' />
     </section>
   )
 }
